@@ -2,14 +2,15 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Đặt hoa – Hoa Mộc</title>
-  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html">Hoa Mộc</a>
-      <nav class="main-nav">
+      <nav class="main-nav" aria-label="Điều hướng chính">
         <ul>
           <li><a href="index.html#san-pham">Sản phẩm</a></li>
           <li><a href="index.html#bang-gia">Bảng giá</a></li>
@@ -21,17 +22,55 @@
 
   <main class="container">
     <h1>Đặt hoa</h1>
-    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
-    <form class="order-form">
+    <form class="order-form" method="post" action="dat-hoa.html">
       <p>
         <label for="ho-ten">Họ tên người nhận</label>
         <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
       </p>
-      <!-- HOAN_THIEN (Mục 4.3): các ô theo bảng trong đề, mỗi ô một thẻ p như ô Họ tên -->
+      <p>
+        <label for="dien-thoai">Số điện thoại</label>
+        <input type="tel" id="dien-thoai" name="dien_thoai" placeholder="0912345678" pattern="[0-9]{10}" required>
+      </p>
+      <p>
+        <label for="ngay-giao">Ngày giao</label>
+        <input type="date" id="ngay-giao" name="ngay_giao" required>
+      </p>
+      <p>
+        <label for="loai-hoa">Loại hoa</label>
+        <select id="loai-hoa" name="loai_hoa" required>
+          <option value="">-- Chọn loại hoa --</option>
+          <option value="hoa-hong">Hoa hồng</option>
+          <option value="huong-duong">Hướng dương</option>
+          <option value="cam-tu-cau">Cẩm tú cầu</option>
+          <option value="hoa-mix">Bó hoa mix</option>
+        </select>
+      </p>
+      <p>
+        <label for="so-luong">Số bó</label>
+        <input type="number" id="so-luong" name="so_luong" min="1" max="20" value="1" required>
+      </p>
       <p>
         Cỡ bó:
-        <input type="radio" id="co-s" name="co_bo" value="S"> <label for="co-s">S</label>
-        <!-- HOAN_THIEN (Mục 4.3): radio M (chọn sẵn) và L -->
+        <input type="radio" id="co-s" name="co_bo" value="S">
+        <label for="co-s">S</label>
+        <input type="radio" id="co-m" name="co_bo" value="M" checked>
+        <label for="co-m">M</label>
+        <input type="radio" id="co-l" name="co_bo" value="L">
+        <label for="co-l">L</label>
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-thiep" name="them[]" value="thiep">
+        <label for="them-thiep">Thiệp chúc mừng</label>
+        <input type="checkbox" id="them-ruy-bang" name="them[]" value="ruy-bang">
+        <label for="them-ruy-bang">Ruy băng</label>
+      </p>
+      <p>
+        <label for="loi-nhan">Lời nhắn</label>
+        <textarea id="loi-nhan" name="loi_nhan" rows="4"></textarea>
+      </p>
+      <p>
+        <button type="submit">Đặt hoa</button>
       </p>
     </form>
   </main>
