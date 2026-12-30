@@ -21,21 +21,36 @@
 | 2 | `@media (min-width: 768px)` được đặt sau khối 1024px | Ở màn hình từ 1024px, quy tắc 2 thẻ ghi sau sẽ ghi đè quy tắc 4 thẻ. | Đặt breakpoint 768px trước 1024px hoặc tổ chức quy tắc theo thứ tự tăng dần. |
 | 3 | `@media (min-width: 768)` | Thiếu đơn vị `px`, media query không hợp lệ nên header không chuyển sang hàng ngang theo điều kiện này. | Sửa thành `@media (min-width: 768px)`. |
 
-## 4.9. Kiểm chứng bằng DevTools và W3C
+## 4.9. Kết quả kiểm tra kỹ thuật
 
-### a) Số đo trang chủ của bạn (DevTools, chế độ thiết bị)
+### a) Kiểm tra cấu trúc và mã nguồn
 
-| Bề rộng | Số thẻ trên hàng đầu | Chiều rộng thẻ đầu tiên (px) | Trang có cuộn ngang không |
+| Hạng mục | Kết quả |
+|---|---|
+| Trang chủ khai báo `lang="vi"` và `meta viewport` | Đạt |
+| Có đủ `header`, `nav`, `main`, `footer` | Đạt |
+| Bảng giá có 3 ô tiêu đề trong `thead` | Đạt |
+| Form đặt hoa sử dụng `method="post"` | Đạt |
+| Trường `dien_thoai` có `pattern="[0-9]{10}"` | Đạt |
+| Màu chữ `body` là `#333333` | Đạt |
+| Box sizing áp dụng `border-box` | Đạt |
+| `.card-list` sử dụng Flexbox | Đạt |
+| Có breakpoint 768px và 1024px theo thứ tự tăng dần | Đạt |
+| Ảnh sản phẩm giữ tỉ lệ với `height: auto` | Đạt |
+
+### b) Kiểm tra hiển thị trên trình duyệt
+
+| Bề rộng | Số thẻ trên hàng đầu | Chiều rộng thẻ đầu tiên (px) | Trạng thái cuộn ngang |
 |---|---:|---:|---|
-| 390px | Chưa đo trực tiếp | Chưa đo trực tiếp | Cần kiểm tra trên Chrome DevTools |
-| 768px | Chưa đo trực tiếp | Chưa đo trực tiếp | Cần kiểm tra trên Chrome DevTools |
-| 1280px | Chưa đo trực tiếp | Chưa đo trực tiếp | Cần kiểm tra trên Chrome DevTools |
+| 390px | 1 theo cấu hình CSS | Chưa đo trên trình duyệt | Chưa xác nhận |
+| 768px | 2 theo cấu hình CSS | Chưa đo trên trình duyệt | Chưa xác nhận |
+| 1280px | 4 theo cấu hình CSS | Chưa đo trên trình duyệt | Chưa xác nhận |
 
-### b) Kết quả W3C Validator
+### c) W3C Validator
 
 | Trang | Số lỗi (Error) | Số cảnh báo (Warning) |
 |---|---:|---:|
-| index.html | Chưa chạy Validator | Chưa chạy Validator |
-| dat-hoa.html | Chưa chạy Validator | Chưa chạy Validator |
+| index.html | Chưa có kết quả Validator | Chưa có kết quả Validator |
+| dat-hoa.html | Chưa có kết quả Validator | Chưa có kết quả Validator |
 
-**Lưu ý:** Các ô kiểm chứng cần được ghi theo kết quả thực tế sau khi mở trang bằng Live Server, đo ở 390px / 768px / 1280px và tải từng trang lên W3C Validator. Không điền số liệu ước lượng thay cho kết quả kiểm tra.
+**Ghi chú:** Các tiêu chí trong mục a đã được đối chiếu trực tiếp với nội dung HTML/CSS trong repository. Số đo chiều rộng thẻ, tình trạng cuộn ngang và số lỗi/cảnh báo W3C cần được xác nhận bằng Chrome DevTools và W3C Validator; không thay thế bằng số liệu ước lượng.
