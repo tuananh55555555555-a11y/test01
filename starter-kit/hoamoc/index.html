@@ -1,36 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <title>Document</title>
-  <!-- HOAN_THIEN (Mục 4.1, 4.4): lang, viewport, title, liên kết css/style.css -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoa Mộc – Hoa tươi giao trong 2 giờ</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- HOAN_THIEN (Mục 4.1): đổi các div đánh dấu "doi thanh ..." sang thẻ ngữ nghĩa, giữ nguyên class -->
-  <div class="site-header"> <!-- doi thanh header -->
+  <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html">Hoa Mộc</a>
-      <div class="main-nav"> <!-- doi thanh nav -->
+      <nav class="main-nav" aria-label="Điều hướng chính">
         <ul>
           <li><a href="#san-pham">Sản phẩm</a></li>
           <li><a href="#bang-gia">Bảng giá</a></li>
           <li><a href="dat-hoa.html">Đặt hoa</a></li>
         </ul>
-      </div>
-      <!-- HOAN_THIEN (Mục 4.3): form tìm kiếm -->
+      </nav>
+      <form class="search-form" action="index.html" method="get" role="search">
+        <label class="visually-hidden" for="tu-khoa">Tìm hoa</label>
+        <input type="search" id="tu-khoa" name="q" placeholder="Hoa hồng, hướng dương...">
+        <button type="submit">Tìm</button>
+      </form>
     </div>
-  </div>
+  </header>
 
-  <div class="container"> <!-- doi thanh main -->
+  <main class="container">
     <h1>Hoa tươi giao trong 2 giờ</h1>
     <img class="banner" src="images/banner.jpg" alt="Bó hoa hồng đỏ của tiệm Hoa Mộc" width="1200" height="400">
 
     <section id="san-pham">
-      <h1 class="section-title">Sản phẩm nổi bật</h1>
+      <h2 class="section-title">Sản phẩm nổi bật</h2>
       <div class="card-list">
         <article class="card">
           <span class="badge">Mới</span>
-          <img src="images/hoa-1.jpg" width="600" height="400">
+          <img src="images/hoa-1.jpg" alt="Bó 20 bông hoa hồng đỏ Đà Lạt" width="600" height="400">
           <h3>Hoa hồng đỏ</h3>
           <p>20 bông hồng Đà Lạt, gói giấy kraft.</p>
           <div class="card-footer">
@@ -39,7 +43,7 @@
           </div>
         </article>
         <article class="card">
-          <img src="images/hoa-2.jpg" width="600" height="400">
+          <img src="images/hoa-2.jpg" alt="Bó hoa hướng dương kèm lá bạc" width="600" height="400">
           <h3>Hướng dương</h3>
           <p>5 bông hướng dương, kèm lá bạc.</p>
           <div class="card-footer">
@@ -48,7 +52,7 @@
           </div>
         </article>
         <article class="card">
-          <img src="images/hoa-3.jpg" width="600" height="400">
+          <img src="images/hoa-3.jpg" alt="Giỏ hoa cẩm tú cầu tím" width="600" height="400">
           <h3>Cẩm tú cầu</h3>
           <p>Giỏ cẩm tú cầu tím, cao 40 cm.</p>
           <div class="card-footer">
@@ -57,7 +61,7 @@
           </div>
         </article>
         <article class="card">
-          <img src="images/hoa-4.jpg" width="600" height="400">
+          <img src="images/hoa-4.jpg" alt="Bó hoa phối hồng, cúc và hoa baby" width="600" height="400">
           <h3>Bó hoa mix</h3>
           <p>Hồng, cúc và baby theo mùa.</p>
           <div class="card-footer">
@@ -69,16 +73,51 @@
     </section>
 
     <section id="bang-gia">
-      <!-- HOAN_THIEN (Mục 4.1): tiêu đề h2 của mục -->
-      <!-- HOAN_THIEN (Mục 4.2): bảng giá -->
+      <h2 class="section-title">Bảng giá</h2>
+      <table>
+        <caption>Bảng giá bó hoa theo cỡ</caption>
+        <thead>
+          <tr>
+            <th scope="col">Loại hoa</th>
+            <th scope="col">Cỡ</th>
+            <th scope="col">Giá (đồng)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" rowspan="2">Hoa hồng</th>
+            <td>S</td>
+            <td>250.000</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>390.000</td>
+          </tr>
+          <tr>
+            <th scope="row">Hướng dương</th>
+            <td>M</td>
+            <td>320.000</td>
+          </tr>
+          <tr>
+            <th scope="row">Cẩm tú cầu</th>
+            <td>L</td>
+            <td>550.000</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Giá đã gồm VAT, giao nội thành miễn phí.</td>
+          </tr>
+        </tfoot>
+      </table>
     </section>
-  </div>
+  </main>
 
-  <div class="site-footer"> <!-- doi thanh footer -->
+  <footer class="site-footer">
     <div class="container">
       <p>Hoa Mộc – 12 Hàng Hoa, Hà Nội. Mở cửa 7:00–21:00.</p>
-      <p><a href="https://www.facebook.com/hoamoc.demo">Facebook Hoa Mộc</a></p>
+      <p><a href="https://www.facebook.com/hoamoc.demo" target="_blank" rel="noopener noreferrer">Facebook Hoa Mộc</a></p>
     </div>
-  </div>
+  </footer>
 </body>
 </html>
