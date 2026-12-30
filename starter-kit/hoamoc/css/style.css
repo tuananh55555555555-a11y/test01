@@ -1,34 +1,50 @@
-/* Hoa Mộc – style.css. Viết tại các chỗ HOAN_THIEN, sửa tại SUA_LOI. Phần "Có sẵn" không cần sửa. */
+/* Hoa Mộc – style.css */
 
-/* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
-/* HOAN_THIEN */
+/* Box Model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
-/* ===== Mục 4.4: định dạng chung ===== */
+/* Định dạng chung */
 body {
   margin: 0;
-  /* HOAN_THIEN: font-family, color, line-height, background-color */
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  line-height: 1.6;
+  background-color: #fdf2f6;
 }
 
 h1 {
-  /* HOAN_THIEN */
+  margin: 2rem 0 1.5rem;
+  color: #c2185b;
+  text-align: center;
 }
 
 .section-title {
-  text-align: center;
   color: #2e7d32;
+  text-align: center;
 }
 
 .main-nav a {
-  /* HOAN_THIEN */
+  color: #333333;
+  text-decoration: none;
 }
 
-/* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */
+.main-nav a:hover,
+.main-nav a:focus {
+  color: #c2185b;
+  text-decoration: underline;
+}
+
+/* Sửa ba lỗi CSS */
 .price {
-  color: c2185b;
+  color: #c2185b;
   font-weight: 700;
 }
 
-btn {
+.btn {
   display: inline-block;
   padding: 0.5rem 1rem;
   border-radius: 4px;
@@ -38,42 +54,56 @@ btn {
   text-decoration: none;
 }
 
-#san-pham .section-title {
-  color: #555555;
+.btn:hover,
+.btn:focus {
+  background-color: #1b5e20;
 }
 
-/* ===== Mục 4.5: Box Model và Position ===== */
+/* Box Model và Position */
 .container {
-  /* HOAN_THIEN */
+  width: min(90%, 1152px);
+  margin-inline: auto;
 }
 
 .card {
-  flex-basis: 100%;
-  /* HOAN_THIEN */
+  position: relative;
+  flex: 0 0 100%;
+  min-width: 0;
+  padding: 1rem;
+  border-radius: 12px;
+  background-color: #ffffff;
 }
 
 .badge {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  z-index: 1;
   padding: 0.25rem 0.5rem;
   border-radius: 999px;
   background-color: #ffb300;
   color: #3e2723;
   font-size: 0.875rem;
   font-weight: 700;
-  /* HOAN_THIEN */
 }
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   background-color: #ffffff;
   border-top: 4px solid #c2185b;
   border-bottom: 1px solid #e0d6cc;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-  /* HOAN_THIEN */
 }
 
-/* ===== Mục 4.6: Flexbox ===== */
+/* Flexbox */
 .header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
   padding: 0.75rem 0;
-  /* HOAN_THIEN */
 }
 
 .logo {
@@ -84,7 +114,12 @@ btn {
 }
 
 .main-nav ul {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .search-form {
@@ -95,18 +130,25 @@ btn {
 
 .search-form input {
   flex: 1;
+  min-width: 0;
   padding: 0.375rem 0.5rem;
 }
 
 .card-list {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
 }
 
 .card-footer {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
 }
 
-/* ===== Có sẵn: bảng, form, chân trang ===== */
+/* Bảng và biểu mẫu */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -151,7 +193,7 @@ caption {
   color: #ffffff;
 }
 
-/* ===== Có sẵn: trang trí (không chấm điểm, không cần sửa) ===== */
+/* Thành phần biểu mẫu */
 .search-form input,
 .order-form input,
 .order-form select,
@@ -188,6 +230,8 @@ caption {
 
 .banner {
   display: block;
+  width: 100%;
+  height: auto;
   border-radius: 20px;
   box-shadow: 0 12px 30px rgba(194, 24, 91, 0.25);
 }
@@ -203,6 +247,10 @@ main section {
 
 .card img {
   display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
   border-radius: 10px;
 }
 
@@ -232,11 +280,6 @@ tfoot td {
   border-radius: 12px;
   background-color: #ffffff;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-}
-
-h1 {
-  margin: 2rem 0 1.5rem;
-  text-align: center;
 }
 
 .section-title::after {
@@ -271,5 +314,21 @@ h1 {
   margin-right: 1.25rem;
 }
 
-/* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
-/* PHA_2 */
+/* Responsive mobile-first: 1 / 2 / 4 thẻ mỗi hàng */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .card {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: calc((100% - 4.5rem) / 4);
+  }
+}
