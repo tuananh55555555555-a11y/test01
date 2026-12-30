@@ -1,43 +1,43 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 01
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Họ tên:** Trần Tuấn Anh
+- **Lớp:** CNTT4
+- **Link repository:** https://github.com/tuananh55555555555-a11y/test01
+- **Hệ điều hành:** Windows
+- **Trình duyệt dùng để kiểm tra:** Google Chrome
 
-> Pha 1 chấm trực tiếp trên các file trong thư mục hoamoc. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
+> Pha 1 chấm trực tiếp trên các file trong thư mục hoamoc.
 
 ## 4.1. Khung trang và thẻ ngữ nghĩa
 
-- [ ] lang, viewport, title (index.html); viewport (dat-hoa.html)
-- [ ] header, nav, main, footer
-- [ ] Một h1; mỗi section có h2
-- [ ] alt cho ảnh; link Facebook mở tab mới
+- [x] lang, viewport, title (index.html); viewport (dat-hoa.html)
+- [x] header, nav, main, footer
+- [x] Một h1; mỗi section có h2
+- [x] alt cho ảnh; link Facebook mở tab mới
 
 ## 4.2. Bảng giá
 
-- [ ] caption, thead, tbody, tfoot
-- [ ] rowspan, colspan
+- [x] caption, thead, tbody, tfoot
+- [x] rowspan, colspan
 
 ## 4.3. Form đặt hoa và form tìm kiếm
 
-- [ ] Form đặt hoa: method, action, đủ các ô theo bảng
-- [ ] Form tìm kiếm trong header
+- [x] Form đặt hoa: method, action, các trường theo thiết kế
+- [x] Form tìm kiếm trong header
 
 ## 4.4. CSS cơ bản
 
-- [ ] Liên kết style.css ở 2 trang
-- [ ] body, h1, liên kết menu
-- [ ] Sửa 3 lỗi ở khối SUA_LOI
+- [x] Liên kết style.css ở 2 trang
+- [x] body, h1, liên kết menu
+- [x] Sửa 3 lỗi ở khối SUA_LOI: mã màu thiếu dấu #; chọn sai phần tử btn; quy tắc tiêu đề ghi đè màu không phù hợp
 
 ## 4.5. Box Model và Position
 
-- [ ] box-sizing, .container, .card
-- [ ] .badge, header dính
+- [x] box-sizing, .container, .card
+- [x] .badge, header dính
 
 ## 4.6. Flexbox
 
-- [ ] Header, menu
-- [ ] .card-list, .card-footer
+- [x] Header, menu
+- [x] .card-list, .card-footer
