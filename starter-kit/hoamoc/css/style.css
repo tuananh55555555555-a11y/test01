@@ -1,0 +1,275 @@
+/* Hoa Mộc – style.css. Viết tại các chỗ HOAN_THIEN, sửa tại SUA_LOI. Phần "Có sẵn" không cần sửa. */
+
+/* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
+/* HOAN_THIEN */
+
+/* ===== Mục 4.4: định dạng chung ===== */
+body {
+  margin: 0;
+  /* HOAN_THIEN: font-family, color, line-height, background-color */
+}
+
+h1 {
+  /* HOAN_THIEN */
+}
+
+.section-title {
+  text-align: center;
+  color: #2e7d32;
+}
+
+.main-nav a {
+  /* HOAN_THIEN */
+}
+
+/* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */
+.price {
+  color: c2185b;
+  font-weight: 700;
+}
+
+btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  background-color: #2e7d32;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#san-pham .section-title {
+  color: #555555;
+}
+
+/* ===== Mục 4.5: Box Model và Position ===== */
+.container {
+  /* HOAN_THIEN */
+}
+
+.card {
+  flex-basis: 100%;
+  /* HOAN_THIEN */
+}
+
+.badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  background-color: #ffb300;
+  color: #3e2723;
+  font-size: 0.875rem;
+  font-weight: 700;
+  /* HOAN_THIEN */
+}
+
+.site-header {
+  background-color: #ffffff;
+  border-top: 4px solid #c2185b;
+  border-bottom: 1px solid #e0d6cc;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  /* HOAN_THIEN */
+}
+
+/* ===== Mục 4.6: Flexbox ===== */
+.header-inner {
+  padding: 0.75rem 0;
+  /* HOAN_THIEN */
+}
+
+.logo {
+  color: #c2185b;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.main-nav ul {
+  /* HOAN_THIEN */
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 0.375rem 0.5rem;
+}
+
+.card-list {
+  /* HOAN_THIEN */
+}
+
+.card-footer {
+  /* HOAN_THIEN */
+}
+
+/* ===== Có sẵn: bảng, form, chân trang ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid #e0d6cc;
+  text-align: left;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.order-form label {
+  display: inline-block;
+  min-width: 9rem;
+}
+
+.order-form input[type="text"],
+.order-form input[type="tel"],
+.order-form input[type="email"],
+.order-form textarea {
+  width: 100%;
+  padding: 0.375rem 0.5rem;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  padding: 2.5rem 0;
+  background-color: #1b5e20;
+  text-align: center;
+  color: #ffffff;
+}
+
+.site-footer a {
+  color: #ffffff;
+}
+
+/* ===== Có sẵn: trang trí (không chấm điểm, không cần sửa) ===== */
+.search-form input,
+.order-form input,
+.order-form select,
+.order-form textarea {
+  border: 1px solid #d7c9bb;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  padding: 0.375rem 0.5rem;
+  font-size: 1rem;
+}
+
+.search-form button,
+.order-form button {
+  padding: 0.5rem 1.25rem;
+  border: 0;
+  border-radius: 6px;
+  background-color: #c2185b;
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search-form button {
+  padding: 0.375rem 0.75rem;
+  background-color: #2e7d32;
+  font-weight: 400;
+}
+
+.banner {
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(194, 24, 91, 0.25);
+}
+
+main section {
+  margin-top: 2.5rem;
+}
+
+.card {
+  box-shadow: 0 10px 24px rgba(194, 24, 91, 0.12);
+  text-align: center;
+}
+
+.card img {
+  display: block;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 1.125rem;
+}
+
+.card p {
+  margin: 0 0 0.75rem;
+  color: #666666;
+  font-size: 0.9375rem;
+}
+
+thead th {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+tfoot td {
+  background-color: #fff8e1;
+  font-style: italic;
+}
+
+.order-form {
+  padding: 1.5rem;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin: 2rem 0 1.5rem;
+  text-align: center;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+  background-color: #c2185b;
+}
+
+.card-footer a {
+  padding: 0.5rem 1.25rem;
+  border-radius: 999px;
+}
+
+.card-footer .price {
+  font-size: 1.25rem;
+}
+
+#bang-gia {
+  padding: 1.5rem;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+}
+
+.order-form input[type="radio"] + label,
+.order-form input[type="checkbox"] + label {
+  min-width: 0;
+  margin-right: 1.25rem;
+}
+
+/* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
+/* PHA_2 */

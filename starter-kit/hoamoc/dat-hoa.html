@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đặt hoa – Hoa Mộc</title>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Hoa Mộc</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#san-pham">Sản phẩm</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-hoa.html">Đặt hoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt hoa</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="order-form">
+      <p>
+        <label for="ho-ten">Họ tên người nhận</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <!-- HOAN_THIEN (Mục 4.3): các ô theo bảng trong đề, mỗi ô một thẻ p như ô Họ tên -->
+      <p>
+        Cỡ bó:
+        <input type="radio" id="co-s" name="co_bo" value="S"> <label for="co-s">S</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio M (chọn sẵn) và L -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Hoa Mộc – 12 Hàng Hoa, Hà Nội. Mở cửa 7:00–21:00.</p>
+    </div>
+  </footer>
+</body>
+</html>
